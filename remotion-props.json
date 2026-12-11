@@ -1,0 +1,33 @@
+{
+  "audioVoFile": "vo-narasi.wav",
+  "bgmFile": "bgm-warm.mp3",
+  "scenes": [
+    {
+      "scene_ke": 1,
+      "durasi_detik": 15,
+      "pose_maskot": "wave",
+      "posisi_maskot": "bottom-right",
+      "teks_layar_headline": "Senyum Baru untuk Anak Bali",
+      "teks_subtitle_vo": "Bersama Yayasan Senyum Bali, setiap langkah dukungan membuka harapan baru.",
+      "instruksi_animasi": "Maskot menyapa hangat dengan gerakan mengambang halus."
+    },
+    {
+      "scene_ke": 2,
+      "durasi_detik": 15,
+      "pose_maskot": "explain",
+      "posisi_maskot": "bottom-left",
+      "teks_layar_headline": "Operasi & Pendampingan Medis",
+      "teks_subtitle_vo": "Membantu anak dan pasien dengan kelainan kraniofasial secara menyeluruh.",
+      "instruksi_animasi": "Maskot bergeser ke kiri bawah sambil menjelaskan program."
+    },
+    {
+      "scene_ke": 3,
+      "durasi_detik": 15,
+      "pose_maskot": "heart",
+      "posisi_maskot": "center",
+      "teks_layar_headline": "Wujudkan Lebih Banyak Senyuman",
+      "teks_subtitle_vo": "Kunjungi profil kami untuk ikut mendukung perjalanan pemulihan mereka.",
+      "instruksi_animasi": "Maskot di tengah dengan ekspresi hangat menjelang penutup."
+    }
+  ]
+}

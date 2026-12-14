@@ -24,7 +24,7 @@ jobs:
           node-version: "20"
 
       - name: Install dependencies
-        run: npm ci || npm install
+        run: npm install --no-audit --no-fund && ls -la node_modules/.bin
 
       - name: Render MP4 with Remotion
         run: npx remotion render src/index.ts YayasanSenyumMascot out/video-final.mp4 --codec h264

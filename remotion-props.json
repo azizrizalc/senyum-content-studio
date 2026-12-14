@@ -8,49 +8,49 @@
       "pose_maskot": "wave",
       "posisi_maskot": "bottom-right",
       "tema_visual": "warm_cream",
-      "teks_layar_headline": "Mitos vs Fakta Bibir Sumbing",
-      "teks_subtitle_vo": "Halo, Sahabat Senyum!",
-      "instruksi_animasi": "Maskot muncul dari bawah dengan animasi fade-in sambil melambaikan tangan ramah."
+      "teks_layar_headline": "Mitos vs Fakta Senyum",
+      "teks_subtitle_vo": "Halo teman Senyum! Si Lengkung punya satu pertanyaan penting nih.",
+      "instruksi_animasi": "Maskot muncul dari bawah dengan animasi bounce, lambaikan tangan dengan ramah."
     },
     {
       "scene_ke": 2,
       "durasi_detik": 10,
       "pose_maskot": "thinking",
       "posisi_maskot": "bottom-left",
-      "tema_visual": "soft_mint",
-      "teks_layar_headline": "MITOS: Cuma Soal Penampilan?",
-      "teks_subtitle_vo": "Sering dengar mitos kalau operasi bibir sumbing itu cuma buat penampilan luar saja?",
-      "instruksi_animasi": "Teks mitos muncul dengan kotak merah bergaya coret, maskot memasang ekspresi berpikir."
+      "tema_visual": "warm_amber",
+      "teks_layar_headline": "Operasi selesai = otomatis lancar bicara?",
+      "teks_subtitle_vo": "Banyak yang bilang, setelah operasi, anak bisa langsung bicara jelas tanpa proses.",
+      "instruksi_animasi": "Teks pertanyaan melayang turun dari atas, maskot berpose berpikir dengan gelembung tanda tanya."
     },
     {
       "scene_ke": 3,
-      "durasi_detik": 15,
-      "pose_maskot": "explain",
+      "durasi_detik": 10,
+      "pose_maskot": "pointing",
       "posisi_maskot": "bottom-right",
-      "tema_visual": "warm_amber",
-      "teks_layar_headline": "FAKTA: Menyangkut Fungsi Vital!",
-      "teks_subtitle_vo": "Padahal, ini bukan cuma soal estetika! Kondisi ini berkaitan dengan fungsi menyusu, bicara, dan kesehatan anak.",
-      "instruksi_animasi": "Icon pendukung seperti botol susu dan simbol suara muncul dengan animasi pop-up di sekitar maskot."
+      "tema_visual": "soft_mint",
+      "teks_layar_headline": "MITOS!",
+      "teks_subtitle_vo": "Jawabannya: Mitos! Operasi adalah langkah awal yang luar biasa.",
+      "instruksi_animasi": "Stempel besar bertuliskan MITOS muncul dengan efek pop-up, maskot menunjuk ke arah stempel."
     },
     {
       "scene_ke": 4,
-      "durasi_detik": 10,
+      "durasi_detik": 12,
       "pose_maskot": "heart",
-      "posisi_maskot": "bottom-left",
-      "tema_visual": "soft_mint",
-      "teks_layar_headline": "Pulih & Tumbuh Percaya Diri",
-      "teks_subtitle_vo": "Dengan dukungan medis dari Yayasan Senyum Bali, anak bisa pulih dan tumbuh percaya diri.",
-      "instruksi_animasi": "Efek partikel hati kecil melayang lembut di latar belakang video, maskot memeluk dada."
+      "posisi_maskot": "center",
+      "tema_visual": "warm_cream",
+      "teks_layar_headline": "Butuh Terapi & Pendampingan",
+      "teks_subtitle_vo": "Sebagian anak membutuhkan terapi bicara & pendampingan agar percaya diri.",
+      "instruksi_animasi": "Visual bertransisi ke foto ilustrasi anak senyum ceria, maskot memeluk simbol hati di tengah."
     },
     {
       "scene_ke": 5,
-      "durasi_detik": 5,
+      "durasi_detik": 8,
       "pose_maskot": "call-to-action",
-      "posisi_maskot": "center",
-      "tema_visual": "warm_cream",
+      "posisi_maskot": "bottom-right",
+      "tema_visual": "warm_amber",
       "teks_layar_headline": "Dukung Senyuman Mereka",
-      "teks_subtitle_vo": "Yuk, dukung mereka meraih senyum impiannya!",
-      "instruksi_animasi": "Tombol tautan atau ajakan donasi/cek bio berdenyut di bagian bawah layar."
+      "teks_subtitle_vo": "Yuk temani langkah mereka bersama Yayasan Senyum Bali. Cek bio kami!",
+      "instruksi_animasi": "Maskot menunjuk ke tombol CTA di bagian bawah, teks ajakan berkedip halus."
     }
   ]
 }
